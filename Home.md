@@ -7,53 +7,53 @@ MICROSOFT VISUAL STUDIO SPECIFICS
 c_cpp_properties.json
 
 -	Microsoft Visual Studio supports a tool for C++ called Intellisense which attempts to populate c_cpp_properties.json with the correct paths
-o	If you do not have the correct paths, the software will get very angry
-o	Paths can be very difficult to locate, so DOCUMENT EVERY PATH when you download Particle board libraries!!!
-o	Each project has a unique c_cpp_properties.json file, so it is easiest to duplicate a template folder with all of the paths already set, and change the name
+- If you do not have the correct paths, the software will get very angry
+- Paths can be very difficult to locate, so DOCUMENT EVERY PATH when you download Particle board libraries!!!
+- Each project has a unique c_cpp_properties.json file, so it is easiest to duplicate a template folder with all of the paths already set, and change the name
 
 Installing the Particle Libraries/Tools
 
 -	MAKE SURE TO WRITE DOWN YOUR PATHS!!!
 -	You will need to install a number of tools, listed below. Read through every step, or you may have to start over
-o	Install Microsoft VS (if you haven’t already)
-o	Install Homebrew
-o	Install node.js 
-o	Install dfu-util 
-o	Install the CLI tools
-o	Install Particle Workbench for VS
-o	Install C++ extensions and linters for VS
+-Install Microsoft VS (if you haven’t already)
+-Install Homebrew
+-Install node.js 
+-Install dfu-util 
+-Install the CLI tools
+-Install Particle Workbench for VS
+-Install C++ extensions and linters for VS
 -	It is best to have a single directory that everything will be saved to, so that you can find packets again in the future
 -	Set your c_cpp_properties.json settings, so it can find all of the particle libraries
 
 Terminal and CLI usage with the Particle Electron
 
 -	Compiling
-o	Right now, compiling locally with VS runs into strange issues with git. They are fixing this, but as of the time of writing, they have not yet.
-o	The best way to compile is to run “particle compile electron” This pushes code to the cloud compiler. 
-o	If you need to change the device and OS type, go to your workspace settings and change the default device and OS configurations
--	Flashing:
-o	Board needs to be in DFU mode (blinking yellow). The easiest way to do this is to set the baud rate to 14400
-o	“Particle flash --usb filename “ is the best way to flash firmware files locally
-o	“Particle flash --serial filename” is the best way to flash a new OS locally
+- Right now, compiling locally with VS runs into strange issues with git. They are fixing this, but as of the time of writing, they have not yet.
+- The best way to compile is to run “particle compile electron” This pushes code to the cloud compiler. 
+- If you need to change the device and OS type, go to your workspace settings and change the default device and OS configurations
+- Flashing:
+- Board needs to be in DFU mode (blinking yellow). The easiest way to do this is to set the baud rate to 14400
+- “Particle flash --usb filename “ is the best way to flash firmware files locally
+- “Particle flash --serial filename” is the best way to flash a new OS locally
 -	Monitoring
-o	“particle serial monitor --follow” will open a serial monitor link to the particle and automatically reconnect when it wakes back up from sleep mode
-o	The baud rate for this is 9600
+- “particle serial monitor --follow” will open a serial monitor link to the particle and automatically reconnect when it wakes back up from sleep mode
+- The baud rate for this is 9600
 -	Particle doctor
-o	This does not work completely for the Electron. At the moment, the only way to update the electron’s Device OS is to do so manually.
+- This does not work completely for the Electron. At the moment, the only way to update the electron’s Device OS is to do so manually.
 
 SERIAL MONITORING
 
 -	Mac Users: Use CoolTerm
 -	Windows: Use TeraTerm
 -	Settings below are for CoolTerm. They should be similar for TeraTerm
-o	Set Baud Rate to 9600
-o	Scan serial ports, it should appear as usbmodem ####
-o	Click connect
-o	If flashing code, set baud rate to 14400 to activate DFU mode
+- Set Baud Rate to 9600
+- Scan serial ports, it should appear as usbmodem ####
+- Click connect
+- If flashing code, set baud rate to 14400 to activate DFU mode
 -	The serial monitor can get tied up easily, so make sure you don’t have two things trying to use the same serial port simultaneously
-o	Ex: The serial port generally cannot be monitored and have code written to it at the same time
-o	Sometimes the board will be trying to use the port, while you are connecting to it, giving you an error message. Don’t worry, reset the board, and try again. 
-o	If that doesn’t work, cold boot it and try again. 
+- Ex: The serial port generally cannot be monitored and have code written to it at the same time
+- Sometimes the board will be trying to use the port, while you are connecting to it, giving you an error message. Don’t worry, reset the board, and try again. 
+- If that doesn’t work, cold boot it and try again. 
 -	NOTE: The board will not show up if it is asleep
 
 PARTICLE ELECTRON SPECIFICS
@@ -63,8 +63,8 @@ Documentation and Commands
 -	Particle forums are often behind in terms of using the latest version. Be patient, and creative. 
 -	The SLEEP_DEEP_MODE command is sensitive to wiring issues, as are commands calling to the SeapHOx. 
 -	particle.connect() is prone to infinite loops with bad connection. Need to insert a breakout condition
-o	In AUTOMATIC Mode, code will not execute until the board has connected to the cloud
-o	In SEMI_AUTOMATIC Mode, the setup loop will execute immediately 
+- In AUTOMATIC Mode, code will not execute until the board has connected to the cloud
+- In SEMI_AUTOMATIC Mode, the setup loop will execute immediately 
 -	millis() has been updated in the latest Device OS (V1.0.1) to fix overflow issues that occurred every 49 days
 -	If you use delays, make sure to take them into account when working with timeouts for publishing and other exports. 
 
