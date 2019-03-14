@@ -4,7 +4,7 @@ Welcome to the sio179-mooring wiki! Right now, it is a general README
 
 # MICROSOFT VISUAL STUDIO SPECIFICS
 
-c_cpp_properties.json
+## c_cpp_properties.json
 
 -	Microsoft Visual Studio supports a tool for C++ called Intellisense which attempts to populate c_cpp_properties.json with the correct paths
 - If you do not have the correct paths, the software will get very angry
@@ -27,18 +27,18 @@ c_cpp_properties.json
 
 ## Terminal and CLI usage with the Particle Electron
 
--	Compiling
+### Compiling
 - Right now, compiling locally with VS runs into strange issues with git. They are fixing this, but as of the time of writing, they have not yet.
 - The best way to compile is to run “particle compile electron” This pushes code to the cloud compiler. 
 - If you need to change the device and OS type, go to your workspace settings and change the default device and OS configurations
-- Flashing:
+### Flashing:
 - Board needs to be in DFU mode (blinking yellow). The easiest way to do this is to set the baud rate to 14400
 - “Particle flash --usb filename “ is the best way to flash firmware files locally
 - “Particle flash --serial filename” is the best way to flash a new OS locally
--	Monitoring
+### Monitoring
 - “particle serial monitor --follow” will open a serial monitor link to the particle and automatically reconnect when it wakes back up from sleep mode
 - The baud rate for this is 9600
--	Particle doctor
+### Particle doctor
 - This does not work completely for the Electron. At the moment, the only way to update the electron’s Device OS is to do so manually.
 
 # SERIAL MONITORING
