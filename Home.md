@@ -14,7 +14,7 @@ Welcome to the sio179-mooring wiki! Right now, it is in a general README format.
 ## Installing the Particle Libraries/Tools
 
 -MAKE SURE TO WRITE DOWN YOUR PATHS!!!
--You will need to install a number of tools, listed below. Read through every step, or you may have to start over
+- You will need to install a number of tools, listed below. Read through every step, or you may have to start over
 
 1. Install Microsoft VS (if you haven’t already)
 2. Install Homebrew
