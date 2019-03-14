@@ -1,4 +1,4 @@
-Welcome to the sio179-mooring wiki! Right now, it is a general README
+Welcome to the sio179-mooring wiki! Right now, it is in a general README format.
 
 03/12/19
 
@@ -31,7 +31,7 @@ Welcome to the sio179-mooring wiki! Right now, it is a general README
 - Right now, compiling locally with VS runs into strange issues with git. They are fixing this, but as of the time of writing, they have not yet.
 - The best way to compile is to run “particle compile electron” This pushes code to the cloud compiler. 
 - If you need to change the device and OS type, go to your workspace settings and change the default device and OS configurations
-### Flashing:
+### Flashing
 - Board needs to be in DFU mode (blinking yellow). The easiest way to do this is to set the baud rate to 14400
 - “Particle flash --usb filename “ is the best way to flash firmware files locally
 - “Particle flash --serial filename” is the best way to flash a new OS locally
