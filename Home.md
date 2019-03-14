@@ -13,8 +13,7 @@ Welcome to the sio179-mooring wiki! Right now, it is in a general README format.
 
 ## Installing the Particle Libraries/Tools
 
--MAKE SURE TO WRITE DOWN YOUR PATHS!!!
-- You will need to install a number of tools, listed below. Read through every step, or you may have to start over
+-MAKE SURE TO WRITE DOWN YOUR PATHS!!! You will need to install a number of tools, listed below. Read through every step, or you may have to start over
 
 1. Install Microsoft VS (if you haven’t already)
 2. Install Homebrew
@@ -23,7 +22,8 @@ Welcome to the sio179-mooring wiki! Right now, it is in a general README format.
 5. Install the CLI tools
 6. Install Particle Workbench for VS
 7. Install C++ extensions and linters for VS
-- It is best to have a single directory that everything will be saved to, so that you can find packets again in the future
+
+Note: It is best to have a single directory that everything will be saved to, so that you can find packets again in the future.
 - Set your c_cpp_properties.json settings, so it can find all of the particle libraries
 
 ## Terminal and CLI usage with the Particle Electron
