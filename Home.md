@@ -6,24 +6,25 @@ Welcome to the sio179-mooring wiki! Right now, it is in a general README format.
 
 ## c_cpp_properties.json
 
--	Microsoft Visual Studio supports a tool for C++ called Intellisense which attempts to populate c_cpp_properties.json with the correct paths
+- Microsoft Visual Studio supports a tool for C++ called Intellisense which attempts to populate c_cpp_properties.json with the correct paths
 - If you do not have the correct paths, the software will get very angry
 - Paths can be very difficult to locate, so DOCUMENT EVERY PATH when you download Particle board libraries!!!
 - Each project has a unique c_cpp_properties.json file, so it is easiest to duplicate a template folder with all of the paths already set, and change the name
 
 ## Installing the Particle Libraries/Tools
 
--	MAKE SURE TO WRITE DOWN YOUR PATHS!!!
--	You will need to install a number of tools, listed below. Read through every step, or you may have to start over
--Install Microsoft VS (if you haven’t already)
--Install Homebrew
--Install node.js 
--Install dfu-util 
--Install the CLI tools
--Install Particle Workbench for VS
--Install C++ extensions and linters for VS
--	It is best to have a single directory that everything will be saved to, so that you can find packets again in the future
--	Set your c_cpp_properties.json settings, so it can find all of the particle libraries
+-MAKE SURE TO WRITE DOWN YOUR PATHS!!!
+-You will need to install a number of tools, listed below. Read through every step, or you may have to start over
+
+1. Install Microsoft VS (if you haven’t already)
+2. Install Homebrew
+3. Install node.js 
+4. Install dfu-util 
+5. Install the CLI tools
+6. Install Particle Workbench for VS
+7. Install C++ extensions and linters for VS
+- It is best to have a single directory that everything will be saved to, so that you can find packets again in the future
+- Set your c_cpp_properties.json settings, so it can find all of the particle libraries
 
 ## Terminal and CLI usage with the Particle Electron
 
@@ -43,30 +44,30 @@ Welcome to the sio179-mooring wiki! Right now, it is in a general README format.
 
 # SERIAL MONITORING
 
--	Mac Users: Use CoolTerm
--	Windows: Use TeraTerm
--	Settings below are for CoolTerm. They should be similar for TeraTerm
+- Mac Users: Use CoolTerm
+- Windows: Use TeraTerm
+- Settings below are for CoolTerm. They should be similar for TeraTerm
 - Set Baud Rate to 9600
 - Scan serial ports, it should appear as usbmodem ####
 - Click connect
 - If flashing code, set baud rate to 14400 to activate DFU mode
--	The serial monitor can get tied up easily, so make sure you don’t have two things trying to use the same serial port simultaneously
+- The serial monitor can get tied up easily, so make sure you don’t have two things trying to use the same serial port simultaneously
 - Ex: The serial port generally cannot be monitored and have code written to it at the same time
 - Sometimes the board will be trying to use the port, while you are connecting to it, giving you an error message. Don’t worry, reset the board, and try again. 
 - If that doesn’t work, cold boot it and try again. 
--	NOTE: The board will not show up if it is asleep
+- NOTE: The board will not show up if it is asleep
 
 # PARTICLE ELECTRON SPECIFICS
 
 ## Documentation and Commands
 
--	Particle forums are often behind in terms of using the latest version. Be patient, and creative. 
--	The SLEEP_DEEP_MODE command is sensitive to wiring issues, as are commands calling to the SeapHOx. 
--	particle.connect() is prone to infinite loops with bad connection. Need to insert a breakout condition
+- Particle forums are often behind in terms of using the latest version. Be patient, and creative. 
+- The SLEEP_DEEP_MODE command is sensitive to wiring issues, as are commands calling to the SeapHOx. 
+- particle.connect() is prone to infinite loops with bad connection. Need to insert a breakout condition
 - In AUTOMATIC Mode, code will not execute until the board has connected to the cloud
 - In SEMI_AUTOMATIC Mode, the setup loop will execute immediately 
--	millis() has been updated in the latest Device OS (V1.0.1) to fix overflow issues that occurred every 49 days
--	If you use delays, make sure to take them into account when working with timeouts for publishing and other exports. 
+- millis() has been updated in the latest Device OS (V1.0.1) to fix overflow issues that occurred every 49 days
+- If you use delays, make sure to take them into account when working with timeouts for publishing and other exports. 
 
 ## Known Electron Issues
 
