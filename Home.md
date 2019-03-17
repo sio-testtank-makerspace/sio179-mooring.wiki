@@ -69,6 +69,7 @@ Note: It is best to have a single directory that everything will be saved to, so
 - In SEMI_AUTOMATIC Mode, the setup loop will execute immediately 
 - millis() has been updated in the latest Device OS (V1.0.1) to fix overflow issues that occurred every 49 days
 - If you use delays, make sure to take them into account when working with timeouts for publishing and other exports. 
+- When using Cellular functions, the compiler needs to know that you are compiling for an electron. The Web IDE, however, requires that you compile for an electron with a specific device name. As a result, unless your device is registered, using cellular functions can be very difficult. 
 
 ## Known Electron Issues
 
@@ -82,7 +83,6 @@ Note: It is best to have a single directory that everything will be saved to, so
 
 - Use the flashing LED on the board. The particle documentation will tell you what each color pattern means
 - Add specific Serial.println statements to various parts. This way, by monitoring the serial output, you can tell where the code is freezing
-
 
 
 
