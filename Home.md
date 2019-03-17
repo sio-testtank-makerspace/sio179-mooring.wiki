@@ -83,7 +83,7 @@ Note: It is best to have a single directory that everything will be saved to, so
 
 - Use the flashing LED on the board. The particle documentation will tell you what each color pattern means
 - Add specific Serial.println statements to various parts. This way, by monitoring the serial output, you can tell where the code is freezing
-
+- Use particle serial monitor --follow, so that you don't have to keep restarting the ports while monitoring. 
 
 
 
